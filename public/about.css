@@ -1,0 +1,540 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Arial";
+}
+
+a{
+    text-decoration: none;
+}
+
+ul {
+    list-style-type: none;
+}
+
+
+.whatsapp-contact div {
+    position: fixed;
+    right: 15px;
+    bottom: 80px;
+    font-weight: bold;
+    text-align: center;
+    z-index: 10;
+}
+
+.whatsapp-contact .whatsapp-button {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    background: rgb(0,200,0);
+    border-radius: 50%;
+    border: none;
+    padding: 15px;
+    box-sizing: border-box;
+    z-index: 10;
+    transition: .5s ease;
+}
+
+.whatsapp-contact .whatsapp-button:hover{
+    background: rgb(0,100,0);
+    cursor: pointer;
+}
+
+.whatsapp-contact a i.fa-brands.fa-whatsapp {
+    color: white;
+    font-weight: bold;
+    font-size: 30px;
+}
+
+.header-about {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    background-color: white;
+    z-index: 10;
+}
+
+header{
+    width: 1350px;
+    margin: auto;
+}
+
+#activeLink {
+    color: black;
+    font-weight: bold;
+    text-decoration: underline;
+
+}
+
+.nav-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0 10px;
+}
+
+.nav-top .img-container{
+    width: 10%;
+}
+
+.nav-top .img-container img{
+    width: 100%;
+}
+
+.nav-top .search-container{
+    width: 45%;
+    position: relative;
+}
+
+.nav-top .search-container input{
+    width: 100%;
+    padding: 10px 15px;
+    box-sizing: border-box;
+    border-radius: 8px;
+    border: .5px solid gray;
+}
+
+.nav-top .search-container button{
+    position: absolute;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    box-sizing: border-box;
+    background-color: #193e6d;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 105px;
+    border: none;
+    border-radius: 0 8px 8px 0;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+.nav-top .nav-link-header {
+    width: 40%;
+}
+
+.nav-top .nav-link-header nav ul li a button {
+    background-color: #193e6d;
+    color: white;
+    border: none;
+    padding: 10px;
+    box-sizing: border-box;
+    border-radius: 8px;
+    transition: .5s ease;
+}
+
+.nav-top .nav-link-header nav ul li a button:hover{
+    cursor: pointer;
+    box-shadow: 0 5px 8px rgba(0,0,250,.5);
+}
+
+.nav-top .nav-link-header nav ul{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0 15px;
+}
+
+.nav-top .nav-link-header nav ul li a{
+    display: inline-block;
+    width: 100%;
+    color: gray;
+}
+
+main {
+    margin-top: 120px;
+}
+
+main .container-image-inner{
+    position: relative;
+}
+
+.shadow-box {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0,0,0,.5);
+}
+
+main .container-image-outer .container-image-inner img{
+    width: 100%;
+    height: 90vh;
+    object-fit: cover;
+    object-fit: center;
+}
+
+main .container-image-outer .container-image-inner .container-image-text{
+    position: absolute;
+    top: 35%;
+    left: 20%;
+    right: 20%;
+    bottom: 40%;
+    text-align: center;
+    color: white;
+    text-shadow: 5px 8px 10px rgba(0,0,0,.5);
+    display: flex;
+    flex-direction: column;
+    gap: 40px 0;
+    animation: 1.2s fadeInSlideUp ease forwards;
+}
+
+main .container-image-outer .container-image-inner .container-image-text .project-title {
+    font-size: 35px;
+}
+
+@keyframes fadeInSlideUp {
+    from{
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+main .container-image-outer .container-image-inner .container-image-text .project-description {
+    color: rgba(255,255,255,.9);
+    font-size:  20px;
+}
+
+main .container-image-outer .container-image-inner .container-image-text .project-cta-btn a button{
+    padding: 10px 20px;
+    box-sizing: border-box;
+    background-color: rgba(0, 204, 0, 1);
+    border: none;
+    border-radius: 5px;
+    box-shadow: 0 8px 10px rgba(0,0,0,.5);
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+    transition: .5s ease;
+}
+
+main .container-image-outer .container-image-inner .container-image-text .project-cta-btn a button:hover{
+    background-color: rgba(0,150,0,1);
+}
+
+main .container-88bangunan-advantage {
+    position: absolute;
+    left: 8%;
+    right: 8%;
+    bottom: -180px;
+    display: flex;
+}
+
+main .container-88bangunan-advantage .advantage{
+    background-color: white;
+    padding: 80px 20px;
+    box-sizing: border-box;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 30px 0;
+    cursor: pointer;
+    transition: .5s ease;
+}
+
+main .container-88bangunan-advantage .advantage:hover{
+    transform: scale(105%);
+}
+
+main .container-88bangunan-advantage .advantage p {
+    color: rgba(0,0,0,.5);
+}
+
+main .container-88bangunan-advantage .advantage.quality,
+main .container-88bangunan-advantage .advantage.response {
+    width: 30%;
+}
+
+main .container-88bangunan-advantage .advantage.response {
+    position: absolute;
+    right: 0;
+}
+
+main .container-88bangunan-advantage .advantage.experience {
+    position: absolute;
+    top: -30px;
+    bottom: 0px;
+    left: 30%;
+    right: 30%;
+    width: 40%;
+    flex: 1;
+    border: .5px solid rgba(0,0,0,.1);
+}
+
+main .container-vision-mission {
+    display: flex;
+    gap: 0 30px;
+    width: 1350px;
+    margin: 100px auto;
+    align-items: center;
+    margin-top: 250px;
+}
+
+main .container-image {
+    width: 40%;
+}
+
+main .container-image img{
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    object-fit: center;
+    border-radius: 10px;
+    border: none;
+}
+
+main .container-content{
+    width: 60%;
+    display: flex;
+    flex-direction: column;
+    gap: 30px 0;
+}
+
+main .container-content .content{
+    display: flex;
+    flex-direction: column;
+    gap: 20px 0;
+}
+
+main .container-content .vision h3{
+    font-size: 35px;
+}
+
+main .container-content .mission h3{
+    font-size: 35px;
+}
+
+main .container-content .mission ol {
+    padding: 0 40px;
+    box-sizing: border-box;
+}
+
+main .container-why-choose-us {
+    width: 1350px;
+    background-color: #193e6d;
+    color: white;
+    margin: auto;
+    padding: 40px;
+    box-sizing: border-box;
+    border-radius: 10px;
+}
+
+main .container-why-choose-us .why-choose-us-title {
+    text-align: center;
+    font-size: 35px;
+    text-shadow: 0 5px 8px rgba(0,0,0,.5);
+}
+
+main .container-why-choose-us .why-choose-us-content {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 50px;
+    margin: 40px 0;
+}
+
+main .container-why-choose-us .why-choose-us-content .why-choose-us-section {
+    display: flex;
+    gap: 0 15px;
+}
+
+main .container-why-choose-us .why-choose-us-content .why-choose-us-section .icon-section i{
+    font-size: 30px;
+}
+
+.text-white {
+    color: white;
+    text-shadow: 0 5px 8px rgba(0,0,0,.5);
+    background-color: black;
+    padding: 8px;
+    box-sizing: border-box;
+    border-radius: 8px;
+    box-shadow: 0 5px 8px rgba(255,150,0,.5);
+}
+
+/* FOOTER START */
+
+footer .footer-top-section {
+    max-width: 1350px;
+    margin: 20px auto;
+}
+
+footer .footer-top-section h3{
+    text-transform: capitalize;
+    font-size: 20px;
+}
+
+footer .container-category-footer {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin: 15px 0;
+}
+
+footer .footer-bottom-section {
+    width: 100%;
+    margin: 20px 0 0 0;
+    background-color: #F3F4F7;
+}
+
+footer .footer-bottom-section .footer-bottom-content{
+    max-width: 1350px;
+    margin: auto;
+    padding: 30px 0;
+    box-sizing: border-box;
+    display: flex;
+    align-items: start;
+    justify-content: space-between;
+}
+
+footer .footer-bottom-section .footer-bottom-content .section-1,
+footer .footer-bottom-section .footer-bottom-content .section-2,
+footer .footer-bottom-section .footer-bottom-content .section-4,
+footer .footer-bottom-section .footer-bottom-content .section-5 {
+    width: 15%;
+}
+
+footer .footer-bottom-section .footer-bottom-content .section-3{
+    width: 25%;
+}
+
+footer .footer-bottom-section .footer-bottom-content .section-1 img{
+    width: 100%;
+    object-fit: cover;
+    object-fit: center;
+}
+
+footer .footer-bottom-section .footer-bottom-content .section-1 .outer-section {
+    display: flex;
+    flex-direction: column;
+    gap: 20px 0;
+}
+
+footer .footer-bottom-section .footer-bottom-content .section-1 .flex{
+    display: flex;
+    align-items: center;
+    gap: 0 8px;
+}
+
+footer .footer-bottom-section .footer-bottom-content .section-1 .flex i{
+    font-size: 25px;
+    color: #193e6d;
+}
+
+footer .footer-bottom-section .footer-bottom-content .section-1 .flex div a{
+    color: black;
+    display: flex;
+    flex-direction: column;
+    gap: 5px 0;
+}
+
+footer .footer-bottom-section .footer-bottom-content .section-1 .flex div a h5{
+    font-size: 16px;
+}
+
+footer .footer-bottom-section .footer-bottom-content .section-2 {
+    display: flex;
+    flex-direction: column;
+    gap: 8px 0;
+    margin: 50px 0;
+}
+
+footer .footer-bottom-section .footer-bottom-content .section-2 ul {
+    display: flex;
+    flex-direction: column;
+    gap: 8px 0;
+}
+
+footer .footer-bottom-section .footer-bottom-content .section-2 ul li a{
+    color: gray;
+}
+
+footer .footer-bottom-section .footer-bottom-content .section-3 {
+    display: flex;
+    flex-direction: column;
+    gap: 8px 0;
+    margin: 50px 0;
+}
+
+footer .footer-bottom-section .footer-bottom-content .section-3 p{
+    color: gray;
+}
+
+footer .footer-bottom-section .footer-bottom-content .section-4 {
+    display: flex;
+    flex-direction: column;
+    gap: 8px 0;
+    margin: 50px 0;
+}
+
+footer .footer-bottom-section .footer-bottom-content .section-4 .logo-container{
+    display: flex;
+    align-items: center;
+    gap: 0 8px;
+}
+
+footer .footer-bottom-section .footer-bottom-content .section-4 .logo-container .shopee-container{
+    width: 50%;
+}
+
+footer .footer-bottom-section .footer-bottom-content .section-4 .logo-container .shopee-container img{
+    width: 100%;
+    border-radius: 5px;
+}
+
+footer .footer-bottom-section .footer-bottom-content .section-4 .logo-container .tokopedia-container {
+    display: flex;
+    align-items: center;
+    gap: 0 3px;
+    width: 50%;
+}
+
+footer .footer-bottom-section .footer-bottom-content .section-4 .logo-container .tokopedia-container img{
+    width: 100%;
+}
+
+footer .footer-bottom-section .footer-bottom-content .section-5{
+    display: flex;
+    flex-direction: column;
+    margin: 50px 0;
+    gap: 8px 0;
+}
+
+footer .footer-bottom-section .footer-bottom-content .section-5 i{
+    font-size: 30px;
+    cursor: pointer;
+    color: orange;
+}
+
+footer .footer-bottom-last{
+    background-color: #193e6d;
+    color: white;
+}
+
+footer .footer-bottom-last .copyright-text-container{
+    max-width: 1350px;
+    margin: auto;
+    padding: 15px 0;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+footer .footer-bottom-last .copyright-paragraph-container {
+    max-width: 1350px;
+    margin: auto;
+    padding: 15px 0;
+    box-sizing: border-box;
+    font-size: 15px;
+    color: rgba(255,255,255,.8);
+}
+
+

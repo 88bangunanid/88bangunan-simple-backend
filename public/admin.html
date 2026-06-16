@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Page</title>
+    <link rel="stylesheet" href="./admin.css">
+</head>
+<body>
+
+    <div class="container">
+        <div class="heading-container">
+            <div class="heading">
+                <h1>Halaman Admin</h1>
+                <a href="/admin/addCategory">
+                    <button>Tambah Kategori</button>
+                </a>
+                <a href="/admin/addProduct">
+                    <button>Tambah Produk</button>
+                </a>
+                <a href="/admin/addArticle">
+                    <button>Tambah Artikel</button>
+                </a>
+                <a href="/admin/addBrand">
+                    <button>Tambah Brand</button>
+                </a>
+                
+            </div>
+            <div>
+                <button onClick="logOut()">Logout</button>
+            </div>
+        </div>
+
+        <main>
+            <div class="category-section">
+                <h3 style="font-size: 25px; font-weight: bold;">Daftar Kategori</h3>
+                <div class="category-container"></div>
+            </div>
+            
+            <div class="product-section">
+                <h3 style="font-size: 25px; font-weight: bold;">Daftar Produk</h3>
+                <div class="product-container"></div>
+            </div>
+
+            <div class="article-section">
+                <h3 style="font-size: 25px; font-weight: bold;">Daftar Artikel</h3>
+                <div class="article-container"></div>
+            </div>
+
+            <div class="brand-section">
+                <h3 style="font-size: 25px; font-weight: bold;">Daftar Brand</h3>
+                <div class="brand-container-outer"></div>
+            </div>
+        </main>
+    </div>
+
+    <script type="text/javascript" src="./admin.js"></script>
+</body>
+</html>

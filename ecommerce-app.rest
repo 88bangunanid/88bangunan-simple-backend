@@ -1,0 +1,84 @@
+POST http://localhost:3000/auth/register
+Content-Type: application/json 
+
+{
+    "email": "test@gmail.com",
+    "password": "testPassword123"
+}
+
+# POST http://localhost:3000/auth/login
+# Content-Type: application/json
+
+# {
+#     "email": "test@gmail.com",
+#     "password": "testPassword123"
+# }
+
+# GET http://localhost:3000/api/article
+# Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiaWF0IjoxNzgwMzY3ODQzLCJleHAiOjE3ODA0NTQyNDN9.ICioYMgGflVbBCddUHDJCPblWFuDnrzB1tDtTFN2kAA
+
+# GET http://localhost:3000/article/2
+
+# POST http://localhost:3000/api/article
+# Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiaWF0IjoxNzgwMzY3ODQzLCJleHAiOjE3ODA0NTQyNDN9.ICioYMgGflVbBCddUHDJCPblWFuDnrzB1tDtTFN2kAA
+# Content-Type: application/json
+
+# {
+#     "articleImage": "https://cdn.getswift.asia/unsafe/400x0/filters:format(webp):quality(80)/https://web.mitra10.com/media/Selangkah/cara_menggunakan_mesin_gerinda.jpg",
+#     "articleTitle": "Cara Menggunakan Mesin Gerinda yang Aman untuk Pemula & Profesional",
+#     "articleContent": "1.Pilih Mata Gerinda yang Sesuai\n2.Pastikan Posisi Benda Kerja Stabil\n3. Teknik Memegang Mesin\n4. Perhatikan Arah Percikan Api"
+# }
+
+# GET http://localhost:3000/api/category
+# Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiaWF0IjoxNzgwMjcxNjg4LCJleHAiOjE3ODAzNTgwODh9.j0QOKSMBfoCQbw0c_oklcFrIDHty70ZG9LU_dMROW1o
+
+# GET http://localhost:3000/product/productByCategory/2
+
+# GET http://localhost:3000/api/category/1
+# Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiaWF0IjoxNzc5NDM4MjkwLCJleHAiOjE3Nzk1MjQ2OTB9.chao6FscdyAd0wBusdCynWtZThnv2m1kSgIJ9uHCiPA
+
+# POST http://localhost:3000/api/category
+# Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiaWF0IjoxNzgwMjcxNjg4LCJleHAiOjE3ODAzNTgwODh9.j0QOKSMBfoCQbw0c_oklcFrIDHty70ZG9LU_dMROW1o
+# Content-Type: application/json
+
+# {
+#     "categoryImage": "https://res.cloudinary.com/diy2g3ifx/image/upload/Ina-Photoroom_rahp4w",
+#     "categoryName": "Closet Jongkok"
+# }
+
+# GET http://localhost:3000/api/product
+# Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiaWF0IjoxNzgwMjcxNjg4LCJleHAiOjE3ODAzNTgwODh9.j0QOKSMBfoCQbw0c_oklcFrIDHty70ZG9LU_dMROW1o
+
+# GET http://localhost:3000/api/product/2
+# Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiaWF0IjoxNzc5NDMxMDc1LCJleHAiOjE3Nzk1MTc0NzV9.EkmdKX1Hw5THXyUxMgPaZYCsY3kJX4WUXh4BLo9FG30
+
+# GET http://localhost:3000/product/2
+
+# POST http://localhost:3000/api/product
+# Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiaWF0IjoxNzgwMjcxNjg4LCJleHAiOjE3ODAzNTgwODh9.j0QOKSMBfoCQbw0c_oklcFrIDHty70ZG9LU_dMROW1o
+# Content-Type: application/json 
+
+# {
+#     "categoryName": "Closet Jongkok",
+#     "productImage": "https://res.cloudinary.com/diy2g3ifx/image/upload/Ina-Photoroom_hxvzou",
+#     "productName": "Closet Jongkok Ina C-2",
+#     "productPrice": 200000,
+#     "productDescription": "Closet Jongkok Ina Original dan Berkualitas dapat digunakan sebagai closet jongkok kamar mandi sehingga kualitasnya tidak perlu diragukan lagi dan harga terjangkau !",
+#     "stock": 30
+# }
+
+# PUT http://localhost:3000/api/product/2
+# Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiaWF0IjoxNzc5NDM3NTgzLCJleHAiOjE3Nzk1MjM5ODN9.0zPgs82B2xhvU-OR9JJAb6t6tCNInDIP65XUirV9YTo
+# Content-Type: application/json
+
+# {
+#     "categoryName": "Pintu Kamar Mandi",
+#     "productImage": "https://res.cloudinary.com/diy2g3ifx/image/upload/image-Photoroom_11_fyrzsx",
+#     "productName": "Alindo Pintu Kamar Mandi PVC 70X195 Cm UNION Putih",
+#     "productPrice": 400000,
+#     "productDescription": "",
+#     "stock": 30
+# }
+
+# DELETE http://localhost:3000/api/product/3
+# Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiaWF0IjoxNzc5NDM5NzkwLCJleHAiOjE3Nzk1MjYxOTB9.BMHQRDJrzyguSE1MRfitViThx7DbFoHcLdlqAr_bNVU

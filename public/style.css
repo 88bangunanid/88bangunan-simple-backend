@@ -1,0 +1,80 @@
+* {
+    font-family: "Arial"
+    margin: 0;
+    padding: 0;
+}
+
+.login-container-outer{
+    display: flex; 
+    height: 90vh;
+}
+
+.login-container-inner {
+    width: 450px;
+    margin: auto;
+}
+
+.login-container-inner .container-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px 0;
+}
+
+.d-block {
+    display: block;
+    width: 100%;
+    padding: 8px;
+    box-sizing: border-box;
+    border-radius: 10px;
+    border: .5px solid gray;
+    margin-top: 8px;
+}
+
+.login-container-inner .container-btn{
+    margin-top: 15px;
+}
+
+.login-container-inner .container-btn button:first-child{
+    padding: 8px 15px;
+    box-sizing: border-box;
+    border-radius: 8px;
+    background-color: #193e6d;
+    color: white;
+    border: none;
+    width: 30%;
+    cursor: pointer;
+    transition: .5s ease;
+    font-weight: bold;
+}
+
+.login-container-inner .container-btn button:first-child:hover{
+    background-color: blue;
+}
+
+.login-container-inner .container-form p{
+    color: red;
+    margin: 5px 0 0 0;
+    animation: shake .5s ease forwards;
+}
+
+.failed-to-authenticate-message {
+    display: none;
+}
+
+@keyframes shake {
+    0%{
+        transform: translateX(0);
+    }
+    25%{
+        transform: translateX(10px);
+    }
+    50%{
+        transform: translateX(-10px);
+    }
+    75%{
+        transform: translateX(10px);
+    }
+    100%{
+        transform: translateX(0);
+    }
+}

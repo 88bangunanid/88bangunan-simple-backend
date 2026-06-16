@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ecommerce project | NodeJS SQLLite simple tech</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Login Page -->
+    <div class="login-container-outer">
+        <div class="login-container-inner">
+            <div class="title">
+                <h1>Login</h1>
+            </div>
+            <div class="failed-to-authenticate-message">
+                <p>❌ Failed to Authenticate</p>
+            </div>
+            <div class="container-form">
+                <div>
+                    <label for="email">Email</label>
+                    <input class="d-block" type="email" name="email" id="email" placeholder="Masukkan email anda...">
+                </div>
+                <div>
+                    <label for="password">Password</label>
+                    <input class="d-block" type="password" name="password" id="password" placeholder="Masukkan password anda...">
+                </div>
+            </div>
+            <div class="container-btn" style="display: flex; align-items: center; gap: 0 15px;">
+                <button id="login-btn" onClick="authenticate()">Login</button>
+                <a href="/guest">
+                    <p style="font-weight: bold; text-decoration: underline; cursor: pointer;">Login as Guest</p>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <script type="text/javascript" src="./script.js"></script>
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Halaman Form Tambah Produk</title>
+    <link rel="stylesheet" href="/addProduct.css">
+</head>
+<body>
+
+    <div class="container">
+        <div class="container-inner">
+            <div class="heading-container">
+                <div>
+                    <a href="/admin">
+                        <---
+                    </a>
+                </div>
+                <h1>Tambah Produk</h1>
+            </div>
+            <div class="container-form">
+                <div id="container-category">
+                    <label id="label-category-name" for="categoryName">Nama Kategori</label>
+                    <div id="category-dropdown">
+                        <select name="categoryName" id="categoryName" class="select-category d-block">
+                           
+                        </select>
+                    </div>
+                </div>
+                <div id="container-brand">
+                    <label id="label-brand-name" for="Name">Nama Brand</label>
+                    <div id="brand-dropdown">
+                        <select name="brandName" id="brandName" class="select-brand d-block">
+                           
+                        </select>
+                    </div>
+                </div>
+                <div>
+                    <label for="productImage">Gambar Produk</label>
+                    <input type="text" name="productImage" id="productImage" placeholder="Masukkan Gambar Produk" required class="d-block">
+                </div>
+                <div>
+                    <label for="productName">Nama Produk</label>
+                    <input type="text" name="productName" id="productName" placeholder="Masukkan Nama Produk" required class="d-block">
+                </div>
+                <div>
+                    <label for="productPrice">Harga Produk</label>
+                    <input type="number" name="productPrice" id="productPrice" placeholder="Masukkan Harga Produk" required class="d-block">
+                </div>
+                <div>
+                    <label for="productDescription">Deskripsi Produk</label>
+                    <textarea name="productDescription" id="productDescription" cols="5" rows="8" class="d-block"></textarea>
+                </div>
+                <div>
+                    <label for="stock">Stok Produk</label>
+                    <input type="number" name="stock" id="stock" placeholder="Masukkan stok produk" required class="d-block">
+                </div>
+                <div class="container-btn">
+                    <a href="/admin">
+                        <button>Cancel</button>
+                    </a>
+                    <button id="submit-btn">Submit</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script type="text/javascript" src="/addProduct.js"></script>
+</body>
+</html>

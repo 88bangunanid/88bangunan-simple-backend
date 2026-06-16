@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Halaman Form Update Artikel</title>
+    <link rel="stylesheet" href="/updateArticle.css">
+</head>
+<body>
+    
+    <div class="form-container-outer">
+        <div class="form-container-inner">
+            <div class="btn-title">
+                <a href="/admin">
+                    <button><--</button>
+                </a>
+                <h3>Ubah Artikel</h3>
+            </div>
+            <div>
+                <label for="articleImage">Gambar Artikel</label>
+                <input type="text" name="articleImage" id="articleImage" placeholder="Masukkan gambar artikel" required class="d-block">
+            </div>
+            <div>
+                <label for="articleTitle">Judul Artikel</label>
+                <input type="text" name="articleTitle" id="articleTitle" placeholder="Masukkan judul artikel" required class="d-block">
+            </div>
+            <div>
+                <label for="articleContent">Konten Artikel</label>
+                <textarea name="articleContent" id="articleContent" rows="5" cols="5" placeholder="Masukkan konten artikel" class="d-block"></textarea>
+            </div>
+            <div class="update-article-btn">
+                <button>Ubah Artikel</button>
+            </div>
+        </div>
+    </div>
+
+
+    <script type="text/javascript" src="/updateArticle.js"></script>
+</body>
+</html>
